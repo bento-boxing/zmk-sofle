@@ -39,17 +39,17 @@
         compatible = "zmk,combos";
 
         left_layer {
-            bindings = <&to 1>;
+            bindings = <&tog 1>;
             key-positions = <27 28 29>;
-            layers = <0 1 2>;
+            layers = <0 1>;
             timeout-ms = <150>;
             slow-release;
         };
 
         right_layer {
-            bindings = <&to 1>;
+            bindings = <&tog 1>;
             key-positions = <35 36 37>;
-            layers = <0 1 2>;
+            layers = <0 1>;
             timeout-ms = <150>;
             slow-release;
         };

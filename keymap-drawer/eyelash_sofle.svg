@@ -1527,22 +1527,6 @@ rect.held, rect.combo.held {
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <use href="#mdi:apple-keyboard-control" xlink:href="#mdi:apple-keyboard-control" x="-9" y="-13" height="18" width="18.0" class="key tap glyph mdi:apple-keyboard-control"/>
 </g>
-<g class="combo combopos-0">
-<path d="M140,152 l-38,11" class="combo"/>
-<path d="M140,152 l38,-8" class="combo"/>
-<rect rx="6" ry="6" x="126" y="139" width="28" height="26" class="combo"/>
-<a href="#F_Keys">
-<text x="140" y="152" class="combo tap layer-activator">F_Keys</text>
-</a><text x="140" y="163" class="combo hold">toggle</text>
-</g>
-<g class="combo combopos-1">
-<path d="M784,152 l-38,-8" class="combo"/>
-<path d="M784,152 l38,11" class="combo"/>
-<rect rx="6" ry="6" x="770" y="139" width="28" height="26" class="combo"/>
-<a href="#F_Keys">
-<text x="784" y="152" class="combo tap layer-activator">F_Keys</text>
-</a><text x="784" y="163" class="combo hold">toggle</text>
-</g>
 </g>
 </g>
 <g transform="translate(40, 1165)" class="layer-BT">

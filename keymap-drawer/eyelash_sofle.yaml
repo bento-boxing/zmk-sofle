@@ -263,10 +263,10 @@ layers:
 combos:
 - p: [27, 28, 29]
   k: {t: F_Keys, h: toggle}
-  l: [Focal, F_Keys, QWERTY]
+  l: [Focal, F_Keys]
 - p: [35, 36, 37]
   k: {t: F_Keys, h: toggle}
-  l: [Focal, F_Keys, QWERTY]
+  l: [Focal, F_Keys]
 - p: [48, 49]
   k: '!'
   l: [Focal, F_Keys]
