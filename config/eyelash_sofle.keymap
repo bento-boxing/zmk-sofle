@@ -128,7 +128,7 @@
             bindings = <&kp EQUAL>;
             key-positions = <30 31>;
             timeout-ms = <80>;
-            layers = <0>;
+            layers = <0 1>;
         };
 
         forward_slash {
