@@ -270,10 +270,10 @@ combos:
 - p: [48, 49]
   k: '!'
   l: [Focal, F_Keys]
-- p: [30, 21]
+- p: [43, 48]
   k: (
   l: [Focal, F_Keys]
-- p: [17, 34]
+- p: [42, 47]
   k: )
   l: [Focal, F_Keys]
 - p: [17, 22]
@@ -282,10 +282,10 @@ combos:
 - p: [16, 21]
   k: {t: ']', s: '}'}
   l: [Focal, F_Keys]
-- p: [43, 48]
+- p: [43, 49]
   k: '{'
   l: [Focal, F_Keys]
-- p: [42, 47]
+- p: [41, 47]
   k: '}'
   l: [Focal, F_Keys]
 - p: [33, 34]
