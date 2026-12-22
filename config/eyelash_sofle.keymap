@@ -63,42 +63,42 @@
 
         left_parenthesis {
             bindings = <&kp LEFT_PARENTHESIS>;
-            key-positions = <34 30>;
+            key-positions = <30 21>;
             timeout-ms = <60>;
             layers = <0 1>;
         };
 
         right_parenthesis {
             bindings = <&kp RIGHT_PARENTHESIS>;
-            key-positions = <35 29>;
+            key-positions = <17 34>;
             timeout-ms = <60>;
             layers = <0 1>;
         };
 
         left_square_bracket {
             bindings = <&kp LEFT_BRACKET>;
-            key-positions = <21 17>;
+            key-positions = <17 22>;
             timeout-ms = <60>;
             layers = <0 1>;
         };
 
         right_square_bracket {
             bindings = <&kp RIGHT_BRACKET>;
-            key-positions = <22 16>;
+            key-positions = <16 21>;
             timeout-ms = <60>;
             layers = <0 1>;
         };
 
         left_curly_bracket {
             bindings = <&kp LEFT_BRACE>;
-            key-positions = <47 43>;
+            key-positions = <43 48>;
             timeout-ms = <60>;
             layers = <0 1>;
         };
 
         right_curly_bracket {
             bindings = <&kp RIGHT_BRACE>;
-            key-positions = <48 42>;
+            key-positions = <42 47>;
             timeout-ms = <60>;
             layers = <0 1>;
         };
