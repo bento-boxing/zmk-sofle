@@ -270,22 +270,22 @@ combos:
 - p: [48, 49]
   k: '!'
   l: [Focal, F_Keys]
-- p: [34, 30]
+- p: [30, 21]
   k: (
   l: [Focal, F_Keys]
-- p: [35, 29]
+- p: [17, 34]
   k: )
   l: [Focal, F_Keys]
-- p: [21, 17]
+- p: [17, 22]
   k: {t: '[', s: '{'}
   l: [Focal, F_Keys]
-- p: [22, 16]
+- p: [16, 21]
   k: {t: ']', s: '}'}
   l: [Focal, F_Keys]
-- p: [47, 43]
+- p: [43, 48]
   k: '{'
   l: [Focal, F_Keys]
-- p: [48, 42]
+- p: [42, 47]
   k: '}'
   l: [Focal, F_Keys]
 - p: [33, 34]
