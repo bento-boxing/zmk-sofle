@@ -299,7 +299,7 @@ combos:
   l: [Focal]
 - p: [30, 31]
   k: {t: '=', s: +}
-  l: [Focal]
+  l: [Focal, F_Keys]
 - p: [40, 41]
   k: {t: /, s: '?'}
   l: [Focal]
