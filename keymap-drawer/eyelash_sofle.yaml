@@ -58,7 +58,7 @@ layers:
   - Ctl+Y
   - $$mdi:keyboard-space$$
   - $$mdi:apple-keyboard-control$$
-  - {t: QWERTY, h: toggle}
+  - $$mdi:apple-keyboard-shift$$
   - {t: BT, h: toggle}
   - {t: F_Keys, h: toggle}
   - {t: '$$mdi:backspace$$', type: backspace}
@@ -78,7 +78,7 @@ layers:
   - F8
   - F9
   - F10
-  - PRINTSCREEN
+  - F11
   - {t: '$$mdi:transfer$$', type: trans}
   - .
   - '1'
@@ -112,23 +112,23 @@ layers:
   - {t: '9', s: (}
   - '*'
   - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
-  - {t: '$$mdi:transfer$$', type: trans}
+  - PRINTSCREEN
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: ',', s: <}
   - {t: ;, s: ':'}
   - .
   - $$mdi:apple-keyboard-caps$$
   - $$mdi:volume-off$$
-  - '%'
-  - ^
-  - $$mdi:keyboard-space$$
   - {t: /, s: '?'}
+  - $$mdi:apple-keyboard-option$$
+  - $$mdi:keyboard-space$$
+  - {t: '$$mdi:transfer$$', type: trans}
   - $$mdi:apple-keyboard-shift$$
   - {t: Focal, h: toggle}
   - {t: Focal, h: toggle}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - F11
+  - {t: '$$mdi:transfer$$', type: trans}
   - F12
   QWERTY:
   - $$mdi:keyboard-esc$$
@@ -253,7 +253,7 @@ layers:
   - RGB EFF
   - RGB BRD
   - RGB BRI
-  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: QWERTY, h: toggle}
   - {t: Focal, h: toggle}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
@@ -270,22 +270,22 @@ combos:
 - p: [48, 49]
   k: '!'
   l: [Focal, F_Keys]
-- p: [34, 30]
+- p: [43, 48]
   k: (
   l: [Focal, F_Keys]
-- p: [35, 29]
+- p: [42, 47]
   k: )
   l: [Focal, F_Keys]
-- p: [21, 17]
+- p: [17, 22]
   k: {t: '[', s: '{'}
   l: [Focal, F_Keys]
-- p: [22, 16]
+- p: [16, 21]
   k: {t: ']', s: '}'}
   l: [Focal, F_Keys]
-- p: [47, 43]
+- p: [43, 49]
   k: '{'
   l: [Focal, F_Keys]
-- p: [48, 42]
+- p: [41, 47]
   k: '}'
   l: [Focal, F_Keys]
 - p: [33, 34]
@@ -299,7 +299,7 @@ combos:
   l: [Focal]
 - p: [30, 31]
   k: {t: '=', s: +}
-  l: [Focal]
+  l: [Focal, F_Keys]
 - p: [40, 41]
   k: {t: /, s: '?'}
   l: [Focal]
