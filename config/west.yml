@@ -7,7 +7,8 @@ manifest:
   projects:
     - name: eyelash_sofle
       url: https://github.com/a741725193/zmk-sofle
-      revision: main
+      # Pinned: later commits need ZMK 4.1 and do not build with v0.3-branch+dya
+      revision: cad147725279b0635a3d512ac99f6668bfec3704
     - name: zmk
       remote: cormoran
       revision: v0.3-branch+dya
