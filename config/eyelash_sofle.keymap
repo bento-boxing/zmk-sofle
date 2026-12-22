@@ -193,7 +193,7 @@
 &kp LEFT_GUI  &kp V      &kp L      &kp H      &kp G             &kp K     &bt BT_PRV       &kp Q    &kp F          &kp O           &kp U          &kp J       &kp BSLH
 &kp TAB       &kp S      &kp R      &kp N      &kp T             &kp B     &kp C_VOL_DN     &kp Y    &kp C          &kp A           &kp E          &kp I       &kp RET
 &kp ESCAPE    &kp Z      &kp X      &kp M      &kp D             &kp P     &kp C_VOLUME_UP  &kp SQT  &kp W          &kp COMMA       &kp SEMICOLON  &kp PERIOD  &caps_word
-&kp C_MUTE    &kp LC(Z)  &kp LC(Y)  &kp SPACE  &kp LEFT_CONTROL  &to 2     &to 3            &to 1    &kp BACKSPACE  &kp LEFT_SHIFT  &kp LEFT_ALT   &kp MINUS
+&kp C_MUTE    &kp LC(Z)  &kp LC(Y)  &kp SPACE  &kp LEFT_CONTROL  &kp LEFT_SHIFT  &to 3            &to 1    &kp BACKSPACE  &kp LEFT_SHIFT  &kp LEFT_ALT   &kp MINUS
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOL_DN>;
@@ -202,11 +202,11 @@
 
         F_Keys {
             bindings = <
-&kp GRAVE   &kp F1        &kp F2        &kp F3     &kp F4     &kp F5            &mmv MOVE_UP     &kp F6     &kp F7    &kp F8     &kp F9         &kp F10               &kp PRINTSCREEN
+&kp GRAVE   &kp F1        &kp F2        &kp F3     &kp F4     &kp F5            &mmv MOVE_UP     &kp F6     &kp F7    &kp F8     &kp F9         &kp F10               &kp F11
 &trans      &kp PERIOD    &kp NUMBER_1  &kp N2     &kp N3     &kp PLUS          &mmv MOVE_DOWN   &kp PG_UP  &kp HOME  &kp UP     &kp END        &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
 &trans      &kp NUMBER_0  &kp N4        &kp N5     &kp N6     &kp MINUS         &mmv MOVE_LEFT   &kp PG_DN  &kp LEFT  &kp DOWN   &kp RIGHT      &kp LC(SLASH)         &kp ENTER
-&trans      &kp EQUAL     &kp N7        &kp N8     &kp N9     &kp ASTRK         &mmv MOVE_RIGHT  &trans     &trans    &kp COMMA  &kp SEMICOLON  &kp PERIOD            &kp CAPSLOCK
-&kp C_MUTE  &kp PERCENT   &kp CARET     &kp SPACE  &kp SLASH  &kp LEFT_SHIFT    &to 0            &to 0      &trans    &trans     &kp F11        &kp F12
+&trans      &kp EQUAL     &kp N7        &kp N8     &kp N9     &kp ASTRK         &mmv MOVE_RIGHT  &kp PRINTSCREEN  &trans    &kp COMMA  &kp SEMICOLON  &kp PERIOD            &kp CAPSLOCK
+&kp C_MUTE  &kp SLASH     &kp LEFT_ALT  &kp SPACE  &trans     &kp LEFT_SHIFT    &to 0            &to 0      &trans    &trans     &trans         &kp F12
             >;
 
             display-name = "F_Keys";
@@ -232,7 +232,7 @@
 &rgb_ug RGB_TOG  &trans           &trans           &trans           &bt BT_CLR       &bt BT_CLR_ALL    &mmv MOVE_DOWN   &trans      &trans  &kp F11  &kp F12    &kp UNDER    &kp PLUS
 &rgb_ug RGB_HUI  &out OUT_USB     &out OUT_BLE     &trans           &trans           &sys_reset        &mmv MOVE_LEFT   &sys_reset  &trans  &trans   &trans     &kp LBRC     &kp RBRC
 &rgb_ug RGB_SAI  &trans           &trans           &bootloader      &trans           &trans            &mmv MOVE_RIGHT  &trans      &trans  &trans   &soft_off  &bootloader  &trans
-&trans           &rgb_ug RGB_EFR  &rgb_ug RGB_EFF  &rgb_ug RGB_BRD  &rgb_ug RGB_BRI  &trans            &to 0            &trans      &trans  &trans   &trans     &trans
+&trans           &rgb_ug RGB_EFR  &rgb_ug RGB_EFF  &rgb_ug RGB_BRD  &rgb_ug RGB_BRI  &to 2             &to 0            &trans      &trans  &trans   &trans     &trans
             >;
 
             sensor-bindings = <&scroll_encoder>;
