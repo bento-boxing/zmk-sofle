@@ -226,9 +226,9 @@
         Symbols {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &kp LEFT_BRACKET       &trans  &trans  &trans  &kp RIGHT_BRACKET      &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &kp EQUAL              &kp LEFT_PARENTHESIS   &trans  &trans  &trans  &kp RIGHT_PARENTHESIS  &kp UNDERSCORE         &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &kp LEFT_BRACE         &trans  &trans  &trans  &kp RIGHT_BRACE        &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &kp LEFT_BRACKET       &trans  &trans  &trans  &trans  &kp RIGHT_BRACKET      &trans  &trans  &trans
+&trans  &trans  &trans  &kp EQUAL              &kp LEFT_PARENTHESIS   &trans  &trans  &trans  &trans  &kp RIGHT_PARENTHESIS  &kp UNDERSCORE         &trans  &trans
+&trans  &trans  &trans  &trans  &kp LEFT_BRACE         &trans  &trans  &trans  &trans  &kp RIGHT_BRACE        &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
