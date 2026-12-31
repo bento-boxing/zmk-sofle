@@ -139,6 +139,20 @@
         };
     };
 
+    macros {
+        // Switch to a Bluetooth profile, then clear its pairing.
+        // BT_CLR only works on the profile in use, so it has to switch first.
+        bt_unpair: bt_unpair {
+            compatible = "zmk,behavior-macro-one-param";
+            #binding-cells = <1>;
+            bindings
+                = <&macro_param_1to2>
+                , <&bt BT_SEL MACRO_PLACEHOLDER>
+                , <&bt BT_CLR>
+                ;
+        };
+    };
+
     behaviors {
         // Hold for Shift, tap for one key from the Symbols layer.
         // hold-preferred: any key pressed while this is down is shifted.
@@ -198,7 +212,7 @@
 
         BT {
             bindings = <
-&kp TILDE        &bt BT_SEL 0     &bt BT_SEL 1     &bt BT_SEL 2     &bt BT_SEL 3     &bt BT_SEL 4      &mmv MOVE_UP     &kp F6      &kp F7  &kp F8   &kp F9     &kp F10      &trans
+&kp TILDE        &bt_unpair 0     &bt_unpair 1     &bt_unpair 2     &bt_unpair 3     &bt_unpair 4      &mmv MOVE_UP     &kp F6      &kp F7  &kp F8   &kp F9     &kp F10      &trans
 &rgb_ug RGB_TOG  &trans           &trans           &trans           &bt BT_CLR       &bt BT_CLR_ALL    &mmv MOVE_DOWN   &trans      &trans  &kp F11  &kp F12    &kp UNDER    &kp PLUS
 &rgb_ug RGB_HUI  &out OUT_USB     &out OUT_BLE     &trans           &trans           &sys_reset        &mmv MOVE_LEFT   &sys_reset  &trans  &trans   &trans     &kp LBRC     &kp RBRC
 &rgb_ug RGB_SAI  &trans           &trans           &bootloader      &trans           &trans            &mmv MOVE_RIGHT  &trans      &trans  &trans   &soft_off  &bootloader  &trans
