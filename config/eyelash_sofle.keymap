@@ -61,48 +61,6 @@
             layers = <0 1>;
         };
 
-        left_parenthesis {
-            bindings = <&kp LEFT_PARENTHESIS>;
-            key-positions = <43 48>;
-            timeout-ms = <60>;
-            layers = <0 1>;
-        };
-
-        right_parenthesis {
-            bindings = <&kp RIGHT_PARENTHESIS>;
-            key-positions = <42 47>;
-            timeout-ms = <60>;
-            layers = <0 1>;
-        };
-
-        left_square_bracket {
-            bindings = <&kp LEFT_BRACKET>;
-            key-positions = <17 22>;
-            timeout-ms = <60>;
-            layers = <0 1>;
-        };
-
-        right_square_bracket {
-            bindings = <&kp RIGHT_BRACKET>;
-            key-positions = <16 21>;
-            timeout-ms = <60>;
-            layers = <0 1>;
-        };
-
-        left_curly_bracket {
-            bindings = <&kp LEFT_BRACE>;
-            key-positions = <43 49>;
-            timeout-ms = <60>;
-            layers = <0 1>;
-        };
-
-        right_curly_bracket {
-            bindings = <&kp RIGHT_BRACE>;
-            key-positions = <41 47>;
-            timeout-ms = <60>;
-            layers = <0 1>;
-        };
-
         underscore {
             bindings = <&kp UNDERSCORE>;
             key-positions = <33 34>;
@@ -182,6 +140,18 @@
     };
 
     behaviors {
+        // Hold for Shift, tap for one key from the Symbols layer.
+        // hold-preferred: any key pressed while this is down is shifted.
+        shift_sym: shift_sym {
+            compatible = "zmk,behavior-hold-tap";
+            label = "SHIFT_SYM";
+            bindings = <&kp>, <&sl>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            flavor = "hold-preferred";
+        };
+
     };
 
     keymap {
@@ -193,7 +163,7 @@
 &kp LEFT_GUI  &kp V      &kp L      &kp H      &kp G             &kp K     &bt BT_PRV       &kp Q    &kp F          &kp O           &kp U          &kp J       &kp BSLH
 &kp TAB       &kp S      &kp R      &kp N      &kp T             &kp B     &kp C_VOL_DN     &kp Y    &kp C          &kp A           &kp E          &kp I       &kp RET
 &kp ESCAPE    &kp Z      &kp X      &kp M      &kp D             &kp P     &kp C_VOLUME_UP  &kp SQT  &kp W          &kp COMMA       &kp SEMICOLON  &kp PERIOD  &caps_word
-&kp C_MUTE    &kp LC(Z)  &kp LC(Y)  &kp SPACE  &kp LEFT_CONTROL  &kp LEFT_SHIFT  &to 3            &to 1    &kp BACKSPACE  &kp LEFT_SHIFT  &kp LEFT_ALT   &kp MINUS
+&kp C_MUTE    &kp LC(Z)  &kp LC(Y)  &kp SPACE  &kp LEFT_CONTROL  &to 2            &to 3            &to 1    &kp BACKSPACE  &shift_sym LEFT_SHIFT 4  &kp LEFT_ALT   &kp MINUS
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOL_DN>;
@@ -232,11 +202,24 @@
 &rgb_ug RGB_TOG  &trans           &trans           &trans           &bt BT_CLR       &bt BT_CLR_ALL    &mmv MOVE_DOWN   &trans      &trans  &kp F11  &kp F12    &kp UNDER    &kp PLUS
 &rgb_ug RGB_HUI  &out OUT_USB     &out OUT_BLE     &trans           &trans           &sys_reset        &mmv MOVE_LEFT   &sys_reset  &trans  &trans   &trans     &kp LBRC     &kp RBRC
 &rgb_ug RGB_SAI  &trans           &trans           &bootloader      &trans           &trans            &mmv MOVE_RIGHT  &trans      &trans  &trans   &soft_off  &bootloader  &trans
-&trans           &rgb_ug RGB_EFR  &rgb_ug RGB_EFF  &rgb_ug RGB_BRD  &rgb_ug RGB_BRI  &to 2             &to 0            &trans      &trans  &trans   &trans     &trans
+&trans           &rgb_ug RGB_EFR  &rgb_ug RGB_EFF  &rgb_ug RGB_BRD  &rgb_ug RGB_BRI  &trans            &to 0            &trans      &trans  &trans   &trans     &trans
             >;
 
             sensor-bindings = <&scroll_encoder>;
             label = "BT";
+        };
+
+        Symbols {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &kp LEFT_BRACKET       &trans  &trans  &trans  &kp RIGHT_BRACKET      &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &kp EQUAL              &kp LEFT_PARENTHESIS   &trans  &trans  &trans  &kp RIGHT_PARENTHESIS  &kp UNDERSCORE         &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &kp LEFT_BRACE         &trans  &trans  &trans  &kp RIGHT_BRACE        &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+
+            sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOL_DN>;
+            display-name = "Symbols";
         };
     };
 };
