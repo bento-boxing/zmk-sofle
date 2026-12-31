@@ -120,7 +120,7 @@ layers:
   - $$mdi:apple-keyboard-caps$$
   - $$mdi:volume-off$$
   - {t: /, s: '?'}
-  - $$mdi:apple-keyboard-option$$
+  - Ctl+Y
   - $$mdi:keyboard-space$$
   - {t: '$$mdi:transfer$$', type: trans}
   - $$mdi:apple-keyboard-shift$$
