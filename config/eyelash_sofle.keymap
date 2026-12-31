@@ -213,7 +213,7 @@
         BT {
             bindings = <
 &kp TILDE        &bt_unpair 0     &bt_unpair 1     &bt_unpair 2     &bt_unpair 3     &bt_unpair 4      &mmv MOVE_UP     &kp F6      &kp F7  &kp F8   &kp F9     &kp F10      &trans
-&rgb_ug RGB_TOG  &trans           &trans           &trans           &bt BT_CLR       &bt BT_CLR_ALL    &mmv MOVE_DOWN   &trans      &trans  &kp F11  &kp F12    &kp UNDER    &kp PLUS
+&rgb_ug RGB_TOG  &trans           &trans           &trans           &trans           &trans            &mmv MOVE_DOWN   &trans      &trans  &kp F11  &kp F12    &kp UNDER    &kp PLUS
 &rgb_ug RGB_HUI  &out OUT_USB     &out OUT_BLE     &trans           &trans           &sys_reset        &mmv MOVE_LEFT   &sys_reset  &trans  &trans   &trans     &kp LBRC     &kp RBRC
 &rgb_ug RGB_SAI  &trans           &trans           &bootloader      &trans           &trans            &mmv MOVE_RIGHT  &trans      &trans  &trans   &soft_off  &bootloader  &trans
 &trans           &rgb_ug RGB_EFR  &rgb_ug RGB_EFF  &rgb_ug RGB_BRD  &rgb_ug RGB_BRI  &trans            &to 0            &trans      &trans  &trans   &trans     &trans
